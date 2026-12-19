@@ -1,0 +1,20 @@
+Copyright (c) 2026 Simple Sheep. All rights reserved.
+
+Flockfall, including its source code, scripts, levels, 2D sprites,
+animations, artwork, UI elements, audio, shaders, and other original
+materials (the "Game"), is the proprietary property of Simple Sheep.
+
+No part of Flockfall may be copied, reproduced, modified, distributed,
+decompiled, reverse-engineered, re-uploaded, or used in any commercial or
+non-commercial project without the prior written permission of Simple Sheep,
+except for personal, non-commercial gameplay as intended by the developer.
+
+Streaming, recording, and sharing gameplay videos or screenshots of
+Flockfall (including monetized content on platforms like YouTube or Twitch)
+is permitted, provided credit is given to Simple Sheep.
+
+Third-Party Materials:
+Flockfall incorporates third-party fonts, game engines, libraries, plugins,
+and/or assets that remain the property of their respective owners and are
+governed by their own applicable licenses. Please refer to the accompanying
+THIRD-PARTY-NOTICES.txt or in-game credits for specific attributions.
