@@ -1,0 +1,17 @@
+FLOCKFALL: WOOL AT WAR — BUILD LICENSE AND NOTICES
+
+The original Flockfall source, map definitions, procedural artwork, animation
+scripts, synthesized music/SFX, and project documentation in this build are
+provided as the user's project deliverable. No third-party asset pack is
+represented as original Flockfall artwork.
+
+Bundled third-party software and fonts are governed by their own licenses;
+see THIRD_PARTY_NOTICES.txt and the licenses directory. In particular,
+pygame is LGPL-licensed, Python is PSF-licensed, and DejaVu fonts use the
+DejaVu/Bitstream Vera license. SDL and its satellite libraries retain their
+respective licenses. NumPy is not bundled in the optimized game runtime.
+
+The selected Aria voice clips are included because they were explicitly
+selected for this project. Their generation/service terms are separate from
+the original project code; review those terms before public redistribution.
+No Steam upload, store approval, or public release is claimed by this build.

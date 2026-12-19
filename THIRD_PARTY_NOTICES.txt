@@ -1,0 +1,14 @@
+FLOCKFALL THIRD-PARTY NOTICES — OPTIMIZED PORTABLE
+
+Python 3.13.1 embeddable AMD64: PSF license; see licenses/Python-LICENSE.txt.
+pygame 2.6.1 and its SDL/media DLLs: LGPL and component licenses; see
+licenses/pygame-LGPL.txt and pygame package metadata. Examples, tests, and
+documentation are omitted from the runtime payload; license notices remain.
+DejaVu Sans fonts: see licenses/DejaVu-LICENSE.txt.
+
+NumPy is NOT bundled: the game runtime does not import it. It was used only by
+asset-generation tools. No NumPy/OpenBLAS DLLs are included in this package.
+Original maps, art, animation sheets, and synthesized audio are external files.
+Project/runtime Python code is sourceless bytecode only; no .py files are included.
+Bytecode is not encryption or tamper-proof obfuscation. The selected Aria voice
+service terms. No Steam upload or approval is claimed.
