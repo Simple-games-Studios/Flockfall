@@ -1,3 +1,3 @@
 # Flockfall: Wool at war
 ## A compact RTS
-Download [here](flockfall.vercel.app)
+Download at flockfall.vercel.app
